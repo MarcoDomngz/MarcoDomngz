@@ -16,16 +16,25 @@ const proyectos = [
     tecnologias: ["Oracle SQL","Python","Pandas","Streamlit","Parquet"],
     estilo: "", video: "", ilustracion: "dashboard"
   },
-  {
-    id: "demanda", categoria: "inventario", etiqueta: "Planeación de inventarios",
-    nombre: "Proyección de demanda",
-    resumen: "Herramienta de planeación que integra demanda, existencia y pedidos para apoyar decisiones de compra.",
-    problema: "Identificar necesidades de abastecimiento con una visión integrada de demanda, inventario y pedidos.",
-    solucion: "Relacioné la demanda proyectada con las existencias disponibles y las cantidades pendientes para orientar el análisis de reposición.",
-    funcionalidades: ["Consulta de demanda estimada.", "Integración de existencias y pedidos.", "Evaluación de necesidades de compra."],
-    tecnologias: ["Oracle SQL","Excel"],
-    estilo: "light", video: "", ilustracion: "dashboard"
-  },
+{
+    id: "seleccion", 
+    categoria: "bi", 
+    etiqueta: "Business Intelligence",
+    nombre: "Selección de ventas",
+    resumen: "Análisis de la clasificación comercial de los modelos respaldada por su desempeño de ventas a lo largo del año.",
+    problema: "Identificar si la clasificación de los modelos está respaldada por su comportamiento comercial.",
+    solucion: "Desarrollé una herramienta que integra la clasificación de los productos con su histórico de ventas para facilitar su evaluación comercial.",
+    funcionalidades: [
+        "Seguimiento de la clasificación ABC por modelo.",
+        "Análisis histórico de ventas.",
+        "Evaluación del desempeño comercial de los productos.",
+        "Filtros y comparación de modelos."
+    ],
+    tecnologias: ["Oracle SQL", "Python", "Pandas", "Streamlit", "Parquet"],
+    estilo: "light", 
+    video: "", 
+    ilustracion: "dashboard"
+},
   {
     id: "automatizacion", categoria: "auto", etiqueta: "Automatización",
     nombre: "Automatización de reportes",
