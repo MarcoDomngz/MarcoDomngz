@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portafolio de Marco Domínguez: analítica de datos, inteligencia comercial y automatización.">
+  <meta name="theme-color" content="#F2F4F6">
+  <title>Marco Domínguez | Analítica de datos</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="nav-shell">
+      <a class="brand" href="#inicio" aria-label="Marco Domínguez, inicio"><span class="brand-mark">m<span>·</span>d</span><span>Marco Domínguez<small>Analítica de datos</small></span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="navigation" aria-label="Abrir menú"><span></span><span></span></button>
+      <nav id="navigation" aria-label="Navegación principal">
+        <a href="#perfil">Perfil</a><a href="#proyectos">Proyectos</a><a href="#experiencia">Experiencia</a><a href="#contacto" class="nav-contact">Contacto <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="inicio">
+    <section class="hero shell">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="dot"></span> ANALÍTICA · RETAIL · AUTOMATIZACIÓN</div>
+        <h1>Datos que se<br class="desktop"> convierten en<br class="desktop"> <em>decisiones.</em></h1>
+        <p>Hola, soy Marco Domínguez. Desarrollo soluciones analíticas para entender el desempeño comercial, optimizar inventarios y simplificar procesos de negocio.</p>
+        <div class="hero-actions"><a class="btn primary" href="#proyectos">Explorar proyectos <span>↗</span></a><a class="btn secondary" href="#perfil">Conoce mi perfil <span>↓</span></a></div>
+        <div class="hero-stack"><span>Oracle SQL</span><i></i><span>Python</span><i></i><span>Excel</span><i></i><span>BI</span></div>
+      </div>
+      <div class="hero-art" aria-label="Ilustración conceptual del flujo de datos">
+        <div class="art-top"><span class="art-indicator"><i></i> Flujo analítico</span><span>DE ORIGEN A DECISIÓN</span></div>
+        <div class="pipeline">
+          <div class="source-block"><span class="node-icon db-icon"><i></i><i></i><i></i></span><div><strong>Origen</strong><small>Oracle · Excel</small></div><span class="node-light"></span></div>
+          <div class="flow-line vertical"><b></b></div>
+          <div class="process-block"><span class="node-icon code-icon">&lt;/&gt;</span><div><strong>Transformación</strong><small>SQL · Python</small></div><span class="node-light"></span></div>
+          <div class="split-line"><i></i><i></i></div>
+          <div class="output-row">
+            <div class="output"><span class="bars-icon"><i></i><i></i><i></i><i></i></span><strong>Visualización</strong><small>Indicadores</small></div>
+            <div class="output"><span class="check-icon">✓</span><strong>Acción</strong><small>Decisiones</small></div>
+          </div>
+        </div>
+        <div class="signal"><span>Señales de datos</span><div class="signal-bars" aria-hidden="true"></div><small>Ilustración conceptual</small></div>
+      </div>
+    </section>
+    <section class="profile shell reveal" id="perfil">
+      <div class="section-head"><div><p class="eyebrow">PERFIL</p><h2>El negocio y los datos,<br>en el mismo lugar.</h2></div><p>Mi enfoque combina análisis comercial con el desarrollo de herramientas prácticas para transformar información dispersa en decisiones más claras.</p></div>
+      <div class="expertise">
+        <article><span class="expert-icon"><i class="mini-bars"></i></span><h3>Inteligencia comercial</h3><p>Análisis de ventas, utilidad, inventario y desempeño de productos.</p></article>
+        <article><span class="expert-icon purple"><span>↻</span></span><h3>Automatización</h3><p>Extracción, transformación y actualización de reportes y fuentes de información.</p></article>
+        <article><span class="expert-icon dark">◎</span><h3>Analítica de inventarios</h3><p>Seguimiento de disponibilidad, demanda y abastecimiento para apoyar la planeación.</p></article>
+      </div>
+      <div class="tech-strip"><span>Herramientas de trabajo</span><div><span>Oracle SQL</span><span>Python</span><span>Pandas</span><span>Excel / VBA</span><span>Streamlit</span><span>Parquet</span><span>Apps Script</span></div></div>
+    </section>
+    <section class="work" id="proyectos">
+      <div class="shell">
+        <div class="section-head reveal"><div><p class="eyebrow">PROYECTOS</p><h2>Soluciones en práctica.</h2></div><p>Una selección de herramientas desarrolladas para resolver necesidades reales de análisis, operación y seguimiento.</p></div>
+        <div class="filter-row" aria-label="Filtrar proyectos">
+          <button class="filter active" data-filter="todos" aria-pressed="true">Todos</button>
+          <button class="filter" data-filter="bi" aria-pressed="false">Business Intelligence</button>
+          <button class="filter" data-filter="auto" aria-pressed="false">Automatización</button>
+          <button class="filter" data-filter="inventario" aria-pressed="false">Inventarios</button>
+          <button class="filter" data-filter="personal" aria-pressed="false">Personal</button>
+        </div>
+        <div class="project-grid" id="project-grid"></div>
+      </div>
+    </section>
+    <section id="experiencia" class="experience shell reveal">
+      <div class="section-head"><div><p class="eyebrow">EXPERIENCIA</p><h2>Trayectoria profesional.</h2></div><p>Mi experiencia se centra en analítica comercial aplicada a retail.</p></div>
+      <div class="experience-row"><div class="timeline-dot"></div><div class="experience-label"><span>Retail · Calzado</span><h3>Analítica comercial</h3><p>Experiencia profesional</p></div><div><p>Análisis de ventas, inventario, proyección de demanda y seguimiento de pedidos. Desarrollo de reportes y automatizaciones para facilitar procesos internos de análisis.</p><div class="tags"><span>SQL</span><span>Python</span><span>Excel</span><span>ETL</span></div></div></div>
+    </section>
+    <section id="contacto" class="contact shell">
+      <div class="contact-panel"><div><p class="eyebrow">CONTACTO</p><h2>Conectemos.</h2><p>Analítica de datos, automatización e inteligencia de negocios.</p></div><div class="contact-actions" id="contact-actions"><p class="pending">CV y enlaces de contacto por incorporar.</p></div></div>
+    </section>
+  </main>
+  <footer class="shell"><span>Marco Domínguez</span><a href="#inicio">Volver al inicio ↑</a></footer>
+  <dialog id="project-dialog" aria-labelledby="dialog-title"><div class="dialog-head"><span id="dialog-category" class="eyebrow"></span><button class="close-dialog" aria-label="Cerrar proyecto">×</button></div><div id="dialog-content"></div></dialog>
+</body>
+</html>
