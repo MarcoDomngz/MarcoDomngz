@@ -36,16 +36,6 @@ const proyectos = [
     ilustracion: "dashboard"
 },
   {
-    id: "automatizacion", categoria: "auto", etiqueta: "Automatización",
-    nombre: "Automatización de reportes",
-    resumen: "Extracción de información desde Oracle y actualización centralizada de archivos para el análisis operativo.",
-    problema: "Reducir el trabajo repetitivo de extracción y preparación manual de información.",
-    solucion: "Implementé procesos en Python que consultan Oracle y actualizan archivos estructurados para su consumo en reportes.",
-    funcionalidades: ["Extracción automatizada y parametrización de consultas.", "Generación de archivos de datos.", "Validación de entradas y control de ejecución."],
-    tecnologias: ["Python","Oracle SQL","Pandas","Excel"],
-    estilo: "flow", video: "", ilustracion: "flow"
-  },
-  {
     id: "abastecimiento", categoria: "inventario", etiqueta: "Abastecimiento",
     nombre: "Seguimiento de entregas",
     resumen: "Seguimiento de disponibilidad, pedidos y fechas de entrega para visualizar avances de abastecimiento.",
