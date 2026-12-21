@@ -14,7 +14,8 @@ const proyectos = [
     solucion: "Desarrollé una herramienta para consolidar indicadores y presentar una visión comparable de ventas y utilidad.",
     funcionalidades: ["Consulta y filtros por catálogo y periodo.", "Comparación de ventas, utilidad y evolución comercial.", "Procesamiento incremental y validación de información."],
     tecnologias: ["Oracle SQL","Python","Pandas","Streamlit","Parquet"],
-    estilo: "", video: "", ilustracion: "dashboard"
+    estilo: "", video: "", ilustracion: "dashboard",
+    demoSintetica: true,
   },
 {
     id: "seleccion", 
@@ -33,7 +34,8 @@ const proyectos = [
     tecnologias: ["Oracle SQL", "Python", "Pandas", "Streamlit", "Parquet"],
     estilo: "light", 
     video: "", 
-    ilustracion: "dashboard"
+    ilustracion: "dashboard",
+    demoSintetica: true,
 },
   {
     id: "abastecimiento", categoria: "inventario", etiqueta: "Abastecimiento",
@@ -43,7 +45,8 @@ const proyectos = [
     solucion: "Organicé diferentes fuentes de información en una herramienta de seguimiento que permite consultar el estado de abastecimiento.",
     funcionalidades: ["Consolidación de información de inventarios y pedidos.", "Exploración mediante filtros.", "Seguimiento del estado de entrega por producto."],
     tecnologias: ["Oracle SQL","Excel","Apps Script"],
-    estilo: "light", video: "", ilustracion: "dashboard"
+    estilo: "light", video: "", ilustracion: "dashboard",
+    demoSintetica: true,
   },
   {
     id: "entrenamiento", categoria: "personal", etiqueta: "Proyecto personal",
