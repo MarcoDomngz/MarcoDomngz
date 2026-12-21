@@ -6,3 +6,19 @@
 .mobile .mock-metrics i{height:15px}
 .mobile .mock-metrics i:after{top:5px}
 .detail-section p{font-size:14px;color:var(--muted);line-height:1.7}
+.demo-note {
+    background: #85CED120;
+    border-left: 3px solid #85CED1;
+    padding: 12px 16px;
+    border-radius: 6px;
+    color: #5B6672;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+#dialog-content > .demo-caption {
+    color: #5B6672;
+    font-size: 12px;
+    text-align: center;
+}
